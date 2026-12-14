@@ -1,6 +1,5 @@
-Hi, I contribute to entropy and occasionally build things like:
+I believe in financial self-sovereignty, privacy and permissionless markets.
 
-- 📱 [Veylor](https://veylor.cash/), A Zcash wallet  
-- 🌸 [Magnolia](https://project-magnolia.vercel.app/), a **perpetual DEX aggregator** 
-- 🔮 [Wagerly](https://github.com/ChinmayGopal931/wagerly), a **permissionless predictions market** built entirely on **HyperEVM** 
-- 🏗️ **Auction Managed AMM**, A new amm design which is proven to have more liquidity in equilibrium than any standard, fixed-fee AMM built on **Uniswap v4** [amAMM](https://github.com/Uniswap-Hook-Incubation-1st-Cohort-2024/am-amm)
+I've built [Veylor](https://veylor.cash/), a Zcash wallet, and [zecSwap](https://github.com/ChinmayGopal931/zecSwap), a non-custodial exchange between shielded ZEC and USDC.
+
+I've also contributed to [Zcash](https://github.com/zcash/librustzcash/pull/3609), worked on witness encryption with [Praxis](https://github.com/sovright/zcash-praxis/pull/5), and helped build [am-AMM](https://github.com/Uniswap-Hook-Incubation-1st-Cohort-2024/am-amm), an auction-managed market maker for Uniswap v4.
